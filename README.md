@@ -2,6 +2,8 @@
 
 **Privacy-first, offline-first universal Android document scanner, PDF & office utility, OCR organizer, and encrypted vault.**
 
+![Chartis Offline Demo](docs/chartis-brag.gif)
+
 Chartis processes camera captures, PDFs, images, text recognition, full-text indexing, backups, and vault encryption completely on-device without analytics, ads, cloud uploads, or tracking SDKs (`minSdk 26`, `targetSdk 35`).
 
 ---

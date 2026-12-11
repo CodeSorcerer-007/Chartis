@@ -1,0 +1,218 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 64px 116px;
+      gap: 40px;
+      color: var(--color-ink);
+      font-family: var(--font-display);
+    }
+    .work-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 32px;
+    }
+    .work-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 28px;
+      font-weight: 700;
+      color: #5EEAD4;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+    .work-title {
+      font-size: 62px;
+      line-height: 1.08;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: #F8FAFC;
+    }
+    .format-strip {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .fmt-pill {
+      padding: 10px 18px;
+      border-radius: 12px;
+      background: #1E293B;
+      border: 1px solid #475569;
+      color: #E2E8F0;
+      font-family: var(--font-mono);
+      font-size: 28px;
+      font-weight: 700;
+    }
+    .work-body {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 40px;
+      align-items: stretch;
+    }
+    .ocr-panel {
+      background: #111827;
+      border: 2px solid #334155;
+      border-radius: 28px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .search-bar-mock {
+      background: #1E293B;
+      border: 2px solid #1D4ED8;
+      border-radius: 16px;
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 28px;
+      font-weight: 700;
+      color: #F8FAFC;
+    }
+    .search-latency {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: #115E59;
+      color: #CCFBF1;
+      font-family: var(--font-mono);
+      font-size: 28px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .ocr-excerpt {
+      background: #0F172A;
+      border: 1px solid #334155;
+      border-radius: 18px;
+      padding: 28px;
+      font-family: var(--font-mono);
+      font-size: 29px;
+      line-height: 1.55;
+      color: #CBD5E1;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+    }
+    .ocr-hl {
+      background: #1D4ED8;
+      color: #FFFFFF;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-weight: 700;
+      align-self: flex-start;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+    .tool-card {
+      background: #111827;
+      border: 2px solid #334155;
+      border-radius: 24px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .tool-metric {
+      font-family: var(--font-mono);
+      font-size: 44px;
+      font-weight: 800;
+      color: #93C5FD;
+    }
+    .tool-metric.teal {
+      color: #5EEAD4;
+    }
+    .tool-name {
+      font-size: 32px;
+      font-weight: 700;
+      color: #F8FAFC;
+      margin-bottom: 6px;
+    }
+    .tool-desc {
+      font-size: 28px;
+      line-height: 1.32;
+      color: #CBD5E1;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-workbench" data-width="1920" data-height="1080">
+    <div id="work-head" class="work-header">
+      <div>
+        <div class="work-eyebrow">02 / VIEWER, TOOLKIT &amp; FTS4 OCR</div>
+        <h2 class="work-title">16 Utilities. Measured Fast.</h2>
+      </div>
+      <div class="format-strip">
+        <span class="fmt-pill">PDF</span>
+        <span class="fmt-pill">DOCX</span>
+        <span class="fmt-pill">XLSX</span>
+        <span class="fmt-pill">HEIC</span>
+      </div>
+    </div>
+
+    <div class="work-body">
+      <div id="work-ocr" class="ocr-panel">
+        <div class="search-bar-mock">
+          <span>"INV-2026"</span>
+          <span class="search-latency">10 ms</span>
+        </div>
+        <div class="ocr-excerpt">
+          <span>Northwind Supply</span>
+          <span id="ocr-match" class="ocr-hl">TOTAL: $1,420.00</span>
+          <span>Offline OCR Ready</span>
+        </div>
+      </div>
+
+      <div class="cards-grid">
+        <div id="card-1" class="tool-card">
+          <div class="tool-metric">16 Tools</div>
+          <div>
+            <div class="tool-name">PDF Suite</div>
+            <div class="tool-desc">Merge, split, crop &amp; forms.</div>
+          </div>
+        </div>
+        <div id="card-2" class="tool-card">
+          <div class="tool-metric teal">10 ms</div>
+          <div>
+            <div class="tool-name">FTS4 Search</div>
+            <div class="tool-desc">300 docs indexed locally.</div>
+          </div>
+        </div>
+        <div id="card-3" class="tool-card">
+          <div class="tool-metric teal">431 ms</div>
+          <div>
+            <div class="tool-name">Cold Start</div>
+            <div class="tool-desc">R8 APK • 0 lint errors.</div>
+          </div>
+        </div>
+        <div id="card-4" class="tool-card">
+          <div class="tool-metric">Redact</div>
+          <div>
+            <div class="tool-name">True Burn-In</div>
+            <div class="tool-desc">Strips hidden metadata.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#work-head", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.4, ease: "power4.out" }, 0.05)
+      .fromTo("#work-ocr", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.42, ease: "power3.out" }, 0.2)
+      .fromTo("#ocr-match", { opacity: 0.55, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" }, 0.65)
+      .fromTo("#card-1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power4.out" }, 0.85)
+      .fromTo("#card-2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power4.out" }, 1.25)
+      .fromTo("#card-3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power4.out" }, 1.65)
+      .fromTo("#card-4", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "power4.out" }, 2.05);
+    window.__timelines["scene-workbench"] = tl;
+  </script>
+</template>

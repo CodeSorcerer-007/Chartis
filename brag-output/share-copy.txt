@@ -1,0 +1,1 @@
+Built Chartis: an offline-first Android document scanner, searchable PDF toolkit, FTS4 OCR organizer, and AES-256-GCM vault with zero internet permissions.
