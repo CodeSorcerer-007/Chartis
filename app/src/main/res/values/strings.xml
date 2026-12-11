@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Chartis</string>
+    <string name="widget_title">Chartis Quick Scan</string>
+    <string name="widget_scan">Scan</string>
+    <string name="widget_import">Import</string>
+    <string name="shortcut_scan">Scan</string>
+    <string name="shortcut_scan_long">Scan document</string>
+    <string name="shortcut_import">Import</string>
+    <string name="shortcut_import_long">Import document</string>
+    <string name="shortcut_search">Search</string>
+    <string name="shortcut_search_long">Search library</string>
+</resources>

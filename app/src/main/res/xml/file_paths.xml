@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="documents" path="documents/" />
+    <files-path name="originals" path="originals/" />
+    <files-path name="thumbnails" path="thumbnails/" />
+    <cache-path name="tmp" path="chartis_tmp/" />
+    <cache-path name="vault_preview" path="chartis_vault_preview/" />
+</paths>
